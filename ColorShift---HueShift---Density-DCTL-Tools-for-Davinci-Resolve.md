@@ -1,4 +1,5 @@
-[DCTL Tool Demo](https://www.youtube.com/watch?v=SVuod_7rfDg)
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/SVuod_7rfDg/0.jpg)](http://www.youtube.com/watch?v=SVuod_7rfDg "ColorTwist DCTL Tools for Resolve")
 
 ColorTwist DCTL Tools for Resolve 
 
